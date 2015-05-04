@@ -152,4 +152,4 @@ _Don't forget to add `web2py` and `web2py/site-packages` in your Python path._ S
 
 **Pydev Eclipse template**
 
-The code is also available as a [Pydev Eclipse template](http://code.google.com/p/neo-insert-imports/downloads/detail?name=import_static.xml&can=2&q=)
+The code is also available as a [Pydev Eclipse template](https://github.com/Pierre-Thibault/neo-insert-imports/wiki/import_static.xml)
