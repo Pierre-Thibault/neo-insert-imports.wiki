@@ -4,7 +4,7 @@ insert-imports is a Python script made for people using the web2py framework wit
 
 **Installation**
 
-The script is made to be used as a tool. See [wiki](https://github.com/Pierre-Thibault/neo-insert-imports/wiki).
+The script is made to be used as a tool. A good idea is to put `insert_imports.py` in your path and remove the `.py` extension for convenience.
 
 2011-04-27: First release.
 
@@ -144,7 +144,7 @@ if 0:
 
 
 **Requirements**: Python 2.5 and higher (excluding Python 3).
-_Don't forget to add `web2py` and `web2py/site-packages` in your Python path._ See: [web2py2eclipse](http://code.google.com/p/neo-web2py2eclipse/)
+_Don't forget to add `web2py` and `web2py/site-packages` in your Python path._ See: [web2py2eclipse](https://github.com/Pierre-Thibault/neo-web2py2eclipse/)
 
 
 ---
