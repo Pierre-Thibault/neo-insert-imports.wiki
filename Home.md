@@ -4,7 +4,7 @@ insert-imports is a Python script made for people using the web2py framework wit
 
 **Installation**
 
-The script is made to be used as a tool. Go to [Downloads](http://code.google.com/p/neo-insert-imports/downloads/list) to get the archive. It contains the installation instructions.
+The script is made to be used as a tool. See [wiki](https://github.com/Pierre-Thibault/neo-insert-imports/wiki).
 
 2011-04-27: First release.
 
